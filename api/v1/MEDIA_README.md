@@ -67,6 +67,13 @@ licence. Publishing or adding media still requires the applicable source rights.
    the previous manifests/commits. Reordering or repairing compatible sources
    requires no app release after this integration ships. New protocols do.
 
+## Qudratullah image corrections
+
+Catalogue revision 2 corrects the word order on page 443 and the position of the
+complete ayah 40:41 end sign on page 472 of the Indo-Pak 15-line edition.
+The separate PNGs and ZIP contain identical corrected pages, using the original
+glyphs and canvas dimensions. See [QUL issue 769](https://github.com/TarteelAI/quranic-universal-library/issues/769) for the print references.
+
 ## Known existing source holes
 
 Al-Ajami (`113`) lacks `033050.mp3` and `074040.mp3` in the current GitHub media
